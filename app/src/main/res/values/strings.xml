@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TestZachet</string>
+    <string name="title_main">Выберите тематику</string>
+    <string name="subtitle_main">Тесты по популярным темам. Нажмите «Начать тестирование».</string>
+    <string name="btn_start">Начать тестирование</string>
+    <string name="questions_count">Вопросов: %1$d</string>
+    <string name="question_counter">Вопрос %1$d из %2$d</string>
+    <string name="correct_counter">Правильных: %1$d</string>
+    <string name="btn_next">Следующий вопрос</string>
+    <string name="btn_finish">Завершить тест</string>
+    <string name="btn_exit">Выйти</string>
+    <string name="exit_title">Выйти из теста?</string>
+    <string name="exit_message">Ваш прогресс будет потерян. Продолжить?</string>
+    <string name="btn_exit_confirm">Выйти</string>
+    <string name="btn_exit_cancel">Продолжить</string>
+    <string name="result_title">Результаты теста</string>
+    <string name="result_correct_count">Правильных: %1$d</string>
+    <string name="result_wrong_count">Неправильных: %1$d</string>
+    <string name="result_grade_line">Оценка: %1$s</string>
+    <string name="grade_excellent">Отлично</string>
+    <string name="grade_good">Хорошо</string>
+    <string name="grade_average">Удовлетворительно</string>
+    <string name="grade_poor">Неудовлетворительно</string>
+    <string name="btn_retake">Пройти снова</string>
+    <string name="btn_back_main">На главный экран</string>
+</resources>
